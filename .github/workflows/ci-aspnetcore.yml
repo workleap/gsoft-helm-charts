@@ -31,7 +31,7 @@ jobs:
       - name: Setup Helm
         uses: azure/setup-helm@1a275c3b69536ee54be43f2070a358922e12c8d4 # v4
         with:
-          version: v3.22.1
+          version: v3.22.2
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Lint aspnetcore Helm chart
@@ -74,7 +74,7 @@ jobs:
       - name: Setup Helm
         uses: azure/setup-helm@1a275c3b69536ee54be43f2070a358922e12c8d4 # v4
         with:
-          version: v3.22.1
+          version: v3.22.2
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Create Kubernetes ${{ matrix.kubernetesVersion }} Kind cluster
