@@ -1,5 +1,7 @@
 # Workleap generic Helm charts
 
+> **Deprecated and archived.** This chart is deprecated, this repository is archived and read-only, and no further version will be released. Version 5.1.0 is the final published release. See [`charts/aspnetcore/MIGRATION.md`](charts/aspnetcore/MIGRATION.md) for how to move to its successor.
+
 This repository contains generic Helm charts available through GitHub Pages.
 
 
@@ -173,12 +175,9 @@ See [`charts/aspnetcore/MIGRATION.md`](charts/aspnetcore/MIGRATION.md) for upgra
 
 ## Release and versioning process
 
-* Commit your changes on a new branch.
-* In the same branch, manually bump the version property in `charts/<affected-chartname>/Chart.yaml` by following [SemVer](https://semver.org/) guidelines.
-* Create a pull request and go through the review process.
-* When the pull request is merged back in the main branch, the following workflows are automatically triggered:
-  1. [Release charts](.github/workflows/release-charts.yml): packages the updated chart, creates a GitHub release and updates the public Helm [index.yaml](pages/index.yaml) repository file. This has no effect if no chart version was changed.
-  2. [Deploy pages](.github/workflows/deploy-pages.yml): deploy the latest [index.yaml](https://workleap.github.io/gsoft-helm-charts/index.yaml) file to GitHub Pages.
+No further version is released. The release and Pages deployment workflows have been removed, and this repository is archived, so it accepts no changes.
+
+Versions already published, up to 5.1.0, stay available through the existing [index.yaml](https://workleap.github.io/gsoft-helm-charts/index.yaml).
 
 
 ## License
