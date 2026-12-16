@@ -1,6 +1,6 @@
 # Workleap generic Helm charts
 
-> **Deprecated.** This chart is deprecated and no further version will be released. Version 5.1.0 is the final published release. See [`charts/aspnetcore/MIGRATION.md`](charts/aspnetcore/MIGRATION.md) for how to move to its successor.
+> **Deprecated and archived.** This chart is deprecated, this repository is archived and read-only, and no further version will be released. Version 5.1.0 is the final published release. See [`charts/aspnetcore/MIGRATION.md`](charts/aspnetcore/MIGRATION.md) for how to move to its successor.
 
 This repository contains generic Helm charts available through GitHub Pages.
 
@@ -175,7 +175,7 @@ See [`charts/aspnetcore/MIGRATION.md`](charts/aspnetcore/MIGRATION.md) for upgra
 
 ## Release and versioning process
 
-No further version is released. The release and Pages deployment workflows have been removed, so merging a change to `main` publishes nothing.
+No further version is released. The release and Pages deployment workflows have been removed, and this repository is archived, so it accepts no changes.
 
 Versions already published, up to 5.1.0, stay available through the existing [index.yaml](https://workleap.github.io/gsoft-helm-charts/index.yaml).
 
